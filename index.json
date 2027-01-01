@@ -1,6 +1,11 @@
 {
   "dates": [
     {
+      "date": "2027-01-02",
+      "displayDate": "02/01/2027",
+      "count": 15
+    },
+    {
       "date": "2027-01-01",
       "displayDate": "01/01/2027",
       "count": 15
